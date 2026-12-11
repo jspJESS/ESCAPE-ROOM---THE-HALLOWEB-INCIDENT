@@ -1,0 +1,11 @@
+name: Mi primer workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mostrar un mensaje
+        run: echo "¡Mi primer GitHub Action funciona!"
